@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0",
+  "type": "prompts",
+  "slug": "architecture-review",
+  "displayName": "SOLID & Architecture Deep Review",
+  "version": "1.0.0",
+  "category": "architecture",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "system_only",
+  "description": "Comprehensive architecture, SOLID compliance, coupling, line-budget, and performance audit for a module or repository.",
+  "variables": [
+    "scope"
+  ],
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/architecture-review#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/architecture-review/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/architecture-review.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/architecture-review"
+  }
+}
